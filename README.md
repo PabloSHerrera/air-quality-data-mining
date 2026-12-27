@@ -17,7 +17,7 @@ The `data` folder also has a file for Ukkel, which is not part of the final data
 
 ## Notes on the data
 
-Missing readings are stored as 0, so days without a PM2.5 reading appear as *Good*. Keep this in mind before drawing conclusions from the categories.
+Some days have missing readings. They are left empty, and the 3,644 days without a PM2.5 reading are classified as *No record*.
 
 ## Files
 

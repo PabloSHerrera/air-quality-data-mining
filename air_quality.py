@@ -92,9 +92,9 @@ for variable in variables:
     o3.extend(variable[newyork.columns.tolist()[3]].tolist())
     no2.extend(variable[newyork.columns.tolist()[4]].tolist())
 
-pm25 = [float(element.strip()) if element.strip() else 0 for element in pm25]
-o3 = [float(element.strip()) if element.strip() else 0 for element in o3]
-no2 = [float(element.strip()) if element.strip() else 0 for element in no2]
+pm25 = [float(element.strip()) if element.strip() else float('nan') for element in pm25]
+o3 = [float(element.strip()) if element.strip() else float('nan') for element in o3]
+no2 = [float(element.strip()) if element.strip() else float('nan') for element in no2]
 
 for i in pm25:
     if 0 <= i <= 12.0:
